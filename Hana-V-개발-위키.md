@@ -1,1 +1,0 @@
-![프로젝트 로고](https://repository-images.githubusercontent.com/803797686/e6b85ca6-a734-4df1-8768-4263c41e0033)
