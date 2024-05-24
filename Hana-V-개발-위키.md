@@ -1,7 +1,7 @@
 ![프로젝트 로고](https://repository-images.githubusercontent.com/803797686/e6b85ca6-a734-4df1-8768-4263c41e0033)
 
 # 😜 프로젝트에 기여하기
-Label은 다음과 같습니다.
+**Label**은 다음과 같습니다.
 ![image](https://github.com/hana-runner/hana-v-backend/assets/100909790/81d86da7-6cf0-4258-8eab-3b76de557dd6)
 1. 이슈를 등록하고, 이슈에 대한 feat 브랜치를 생성하세요.
 - 이슈 제목은 {```라벨```}: {```이슈 제목```} 형식으로 작성하며, 이슈 내용은 다음과 같은 이슈 템플릿에 맞춰 작성합니다.
